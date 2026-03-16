@@ -26,23 +26,27 @@
 点击右上角的 `Code` 按钮下载 ZIP 压缩包，或者使用 Git 克隆到本地：
 ```bash
 git clone [https://github.com/你的用户名/你的仓库名.git](https://github.com/你的用户名/你的仓库名.git)
+```
 2. 配置虚拟环境 (推荐)
 建议在项目根目录下创建一个独立的 Python 虚拟环境：
-
-Bash
+```Bash
 python -m venv venv
+```
 激活虚拟环境（Windows）：
 
-Bash
+```Bash
 .\venv\Scripts\activate
+```
 3. 安装依赖
-Bash
+```Bash
 pip install plyer pystray Pillow
+```
 4. 运行程序
 你可以直接通过命令行运行：
 
-Bash
+```Bash
 python pomodoro.py
+```
 🌟 Windows 用户专属便捷启动：
 直接双击项目文件夹中的 启动番茄钟.bat，即可无黑框一键启动！你也可以为该脚本创建快捷方式，并放入 shell:startup 文件夹实现开机自启。
 
